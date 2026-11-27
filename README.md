@@ -40,12 +40,21 @@ When saving public TikTok videos, Snap-Tik exposes the available codecs and file
 
 ## Multilingual Editions
 
-Snap-Tik is available in 14 languages with localized guides and interfaces:
+Snap-Tik is available in 26 languages with localized guides and interfaces:
 
 - [English](https://snap-tik.top/) | [Português (Brasil)](https://snap-tik.top/pt) | [Español](https://snap-tik.top/es)
 - [Русский](https://snap-tik.top/ru) | [Bahasa Indonesia](https://snap-tik.top/id) | [Italiano](https://snap-tik.top/it) | [ภาษาไทย](https://snap-tik.top/th)
 - [Tiếng Việt](https://snap-tik.top/vi) | [العربية](https://snap-tik.top/ar) | [Türkçe](https://snap-tik.top/tr)
 - [Français](https://snap-tik.top/fr) | [Deutsch](https://snap-tik.top/de) | [Polski](https://snap-tik.top/pl) | [Nederlands](https://snap-tik.top/nl)
+- [日本語](https://snap-tik.top/ja) | [한국어](https://snap-tik.top/ko) | [Bahasa Melayu](https://snap-tik.top/ms) | [Tagalog](https://snap-tik.top/tl) | [हिन्दी](https://snap-tik.top/hi)
+- [Українська](https://snap-tik.top/uk) | [Română](https://snap-tik.top/ro) | [Čeština](https://snap-tik.top/cs) | [Ελληνικά](https://snap-tik.top/el) | [Magyar](https://snap-tik.top/hu) | [Basa Jawa](https://snap-tik.top/jv) | [中文](https://snap-tik.top/zh)
+
+---
+
+## Official Links
+
+- **Main Site:** [https://snap-tik.top/](https://snap-tik.top/)
+- **Google Sites Resource Hub:** [https://sites.google.com/view/snap-tik-top](https://sites.google.com/view/snap-tik-top)
 
 ---
 
